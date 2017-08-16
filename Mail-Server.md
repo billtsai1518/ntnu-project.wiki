@@ -1,0 +1,1 @@
+Mail Server is [Mailgun](https://www.mailgun.com/).
